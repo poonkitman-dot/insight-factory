@@ -1,6 +1,6 @@
 # Insight Factory
 
-**Research & Content Intelligence Radar** —— 一个面向研究者与中文内容创作者的开源 AI 情报工作流。
+**Research & Content Intelligence Radar** —— 一个面向学术研究者与中文内容创作者的开源 AI 情报工作流。
 
 Insight Factory 不追求“把一周的新闻全部堆在一起”，而是把公开信号加工成两类可执行成果：
 
