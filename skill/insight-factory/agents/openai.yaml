@@ -1,0 +1,6 @@
+interface:
+  display_name: "Insight Factory"
+  short_description: "把公开AI信号转化为科研选题、小红书内容与信源监测页面"
+  default_prompt: "使用 $insight-factory 分析近期 AI 信号，报告信源状态，并生成科研机会、小红书机会与 HTML 雷达。"
+policy:
+  allow_implicit_invocation: true

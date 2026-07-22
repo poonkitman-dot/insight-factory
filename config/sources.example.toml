@@ -1,0 +1,26 @@
+[project]
+timezone = "Asia/Shanghai"
+window_days = 7
+language = "zh-CN"
+domain_lens = ""
+
+[x]
+enabled = false
+auth_env = "X_BEARER_TOKEN"
+accounts = ["AndrewYNg", "karpathy", "simonw", "lilianweng"]
+
+[youtube]
+enabled = true
+# 使用稳定 channel ID，不要只凭显示名猜测。
+channel_ids = []
+
+[rss]
+enabled = true
+feeds = [
+  "https://www.anthropic.com/rss.xml",
+]
+
+[academic]
+enabled = true
+providers = ["arxiv", "openalex"]
+queries = ["AI agent", "agent memory", "AI evaluation", "AI governance"]

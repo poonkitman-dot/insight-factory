@@ -1,0 +1,14 @@
+{
+  "window": {"start": "2026-07-15T00:00:00+08:00", "end": "2026-07-22T00:00:00+08:00", "timezone": "Asia/Shanghai"},
+  "sources": [
+    {"source_id": "x-builders", "label": "X Builders", "kind": "x", "status": "connected", "fetched_count": 8, "accepted_count": 3, "duplicate_count": 2, "last_checked_at": "2026-07-22T00:00:00+08:00", "message": "Sample data"},
+    {"source_id": "official-blog", "label": "Official Blogs", "kind": "rss", "status": "connected", "fetched_count": 5, "accepted_count": 2, "duplicate_count": 0, "last_checked_at": "2026-07-22T00:00:00+08:00", "message": "Sample data"},
+    {"source_id": "academic", "label": "Academic", "kind": "paper", "status": "degraded", "fetched_count": 12, "accepted_count": 2, "duplicate_count": 1, "last_checked_at": "2026-07-22T00:00:00+08:00", "message": "One provider delayed; sample data"}
+  ],
+  "signals": [
+    {"id": "s1", "source_id": "x-builders", "source_kind": "x", "title": "Agent teams shift attention from demos to evaluation", "url": "https://example.com/x-agent-eval", "published_at": "2026-07-20T10:00:00+08:00", "author": "Sample Builder", "summary": "Practitioners discuss repeatable evaluation for agent workflows.", "tags": ["agent", "evaluation"]},
+    {"id": "s2", "source_id": "official-blog", "source_kind": "rss", "title": "A product team publishes an agent evaluation guide", "url": "https://example.com/blog-agent-eval", "published_at": "2026-07-19T10:00:00+08:00", "author": "Sample Lab", "summary": "The guide emphasizes reproducible tasks and failure analysis.", "tags": ["agent", "evaluation"]},
+    {"id": "s3", "source_id": "academic", "source_kind": "paper", "title": "Benchmarking reliability in tool-using agents", "url": "https://example.com/paper-agent-eval", "published_at": "2026-07-18T10:00:00+08:00", "author": "Sample Researchers", "summary": "A preprint proposes a reliability benchmark for tool-using agents.", "tags": ["agent", "evaluation", "preprint"]},
+    {"id": "s4", "source_id": "x-builders", "source_kind": "x", "title": "Designers share structured context files", "url": "https://example.com/x-design-context", "published_at": "2026-07-21T10:00:00+08:00", "author": "Sample Designer", "summary": "Design-to-code workflows increasingly use structured project context.", "tags": ["context", "design"]}
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "window": {
+    "start": "2026-07-15T00:00:00+08:00",
+    "end": "2026-07-22T00:00:00+08:00",
+    "timezone": "Asia/Shanghai"
+  },
+  "headline": "Agent systems are moving from impressive demos toward verifiable workflows",
+  "source_health": [
+    {
+      "source_id": "x-builders",
+      "label": "X Builders",
+      "kind": "x",
+      "status": "connected",
+      "fetched_count": 8,
+      "accepted_count": 3,
+      "duplicate_count": 2,
+      "last_checked_at": "2026-07-22T00:00:00+08:00",
+      "message": "Sample data"
+    },
+    {
+      "source_id": "official-blog",
+      "label": "Official Blogs",
+      "kind": "rss",
+      "status": "connected",
+      "fetched_count": 5,
+      "accepted_count": 2,
+      "duplicate_count": 0,
+      "last_checked_at": "2026-07-22T00:00:00+08:00",
+      "message": "Sample data"
+    },
+    {
+      "source_id": "academic",
+      "label": "Academic",
+      "kind": "paper",
+      "status": "degraded",
+      "fetched_count": 12,
+      "accepted_count": 2,
+      "duplicate_count": 1,
+      "last_checked_at": "2026-07-22T00:00:00+08:00",
+      "message": "One provider delayed; sample data"
+    }
+  ],
+  "source_clusters": {
+    "x": {
+      "count": 2,
+      "summary": "2 accepted signals",
+      "signal_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    "rss": {
+      "count": 1,
+      "summary": "1 accepted signals",
+      "signal_ids": [
+        "s2"
+      ]
+    },
+    "paper": {
+      "count": 1,
+      "summary": "1 accepted signals",
+      "signal_ids": [
+        "s3"
+      ]
+    }
+  },
+  "trends": [
+    {
+      "name": "Agent moves from discussion to verification",
+      "supporting_lanes": [
+        "paper",
+        "rss",
+        "x"
+      ],
+      "signal_count": 3,
+      "confidence": "medium"
+    },
+    {
+      "name": "Evaluation moves from discussion to verification",
+      "supporting_lanes": [
+        "paper",
+        "rss",
+        "x"
+      ],
+      "signal_count": 3,
+      "confidence": "medium"
+    }
+  ],
+  "opportunities": [
+    {
+      "topic": "agent",
+      "research_score": 6.8,
+      "content_score": 8.2,
+      "research_seed": "Operationalizing and evaluating agent in real workflows",
+      "xiaohongshu_topic": "Agent 为什么从热词变成了工作流关键？",
+      "evidence_count": 3
+    },
+    {
+      "topic": "evaluation",
+      "research_score": 8.6,
+      "content_score": 7.4,
+      "research_seed": "Operationalizing and evaluating evaluation in real workflows",
+      "xiaohongshu_topic": "Evaluation 为什么从热词变成了工作流关键？",
+      "evidence_count": 3
+    },
+    {
+      "topic": "preprint",
+      "research_score": 6.8,
+      "content_score": 7.4,
+      "research_seed": "Operationalizing and evaluating preprint in real workflows",
+      "xiaohongshu_topic": "Preprint 为什么从热词变成了工作流关键？",
+      "evidence_count": 1
+    }
+  ],
+  "ranked_originals": [
+    {
+      "id": "s3",
+      "source_id": "academic",
+      "source_kind": "paper",
+      "title": "Benchmarking reliability in tool-using agents",
+      "url": "https://example.com/paper-agent-eval",
+      "published_at": "2026-07-18T10:00:00+08:00",
+      "author": "Sample Researchers",
+      "summary": "A preprint proposes a reliability benchmark for tool-using agents.",
+      "tags": [
+        "agent",
+        "evaluation",
+        "preprint"
+      ]
+    },
+    {
+      "id": "s1",
+      "source_id": "x-builders",
+      "source_kind": "x",
+      "title": "Agent teams shift attention from demos to evaluation",
+      "url": "https://example.com/x-agent-eval",
+      "published_at": "2026-07-20T10:00:00+08:00",
+      "author": "Sample Builder",
+      "summary": "Practitioners discuss repeatable evaluation for agent workflows.",
+      "tags": [
+        "agent",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "s2",
+      "source_id": "official-blog",
+      "source_kind": "rss",
+      "title": "A product team publishes an agent evaluation guide",
+      "url": "https://example.com/blog-agent-eval",
+      "published_at": "2026-07-19T10:00:00+08:00",
+      "author": "Sample Lab",
+      "summary": "The guide emphasizes reproducible tasks and failure analysis.",
+      "tags": [
+        "agent",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "s4",
+      "source_id": "x-builders",
+      "source_kind": "x",
+      "title": "Designers share structured context files",
+      "url": "https://example.com/x-design-context",
+      "published_at": "2026-07-21T10:00:00+08:00",
+      "author": "Sample Designer",
+      "summary": "Design-to-code workflows increasingly use structured project context.",
+      "tags": [
+        "context",
+        "design"
+      ]
+    }
+  ],
+  "note": "Fictional demonstration data; not a current news report."
+}
